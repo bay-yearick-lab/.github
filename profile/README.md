@@ -4,8 +4,8 @@ The Bay–Yearick Lab is a two-PhD research group from the University of Illinoi
 
 ### People
 
-- **Yong Yi Bay, PhD.** PhD and MS in Computational Aerospace Engineering, University of Illinois Urbana-Champaign. [GitHub](https://github.com/yongyibay) · [GitLab](https://gitlab.com/yongyibay) · [LinkedIn](https://www.linkedin.com/in/yong-yi-bay) · yongyibay@gmail.com
-- **Kallie Yearick, PhD.** PhD and MS in Quantitative Psychology, University of Illinois Urbana-Champaign. [GitHub](https://github.com/kyearick) · [GitLab](https://gitlab.com/kyearick) · [LinkedIn](https://www.linkedin.com/in/kallie-yearick) · kallie.a.yearick@gmail.com
+- **Yong Yi Bay, PhD.** PhD and MS in Computational Aerospace Engineering, University of Illinois Urbana-Champaign. [GitHub](https://github.com/yongyibay) · [LinkedIn](https://www.linkedin.com/in/yong-yi-bay) · yongyibay@gmail.com
+- **Kallie Yearick, PhD.** PhD and MS in Quantitative Psychology, University of Illinois Urbana-Champaign. [GitHub](https://github.com/kyearick) · [LinkedIn](https://www.linkedin.com/in/kallie-yearick) · kallie.a.yearick@gmail.com
 
 ### Research
 

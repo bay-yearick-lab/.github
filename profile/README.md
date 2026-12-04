@@ -10,7 +10,7 @@ The Bay–Yearick Lab is a two-PhD research group from the University of Illinoi
 ### Research
 
 - **GPU-native sparse solvers.** Krylov solvers for cut-cell discretizations: polynomial-preserving aggregation keeps cut-cell conditioning within 3.7x (vs 1.8e11), so preconditioned CG converges in every stress case. 14 CUDA kernels.
-- **Learned solvers with guarantees.** Machine learning inside the solver without giving up convergence: a learned algebraic multigrid preconditioner whose prolongator keeps an exact partition of unity and whose smoother is SPD for every network output; 46% fewer PCG iterations than smoothed aggregation on unseen cut-cell geometries, with NVIDIA Warp GPU kernels and JAX/PyTorch adjoints.
+- **Learned solvers with guarantees.** Machine learning inside the solver without giving up convergence: a learned algebraic multigrid preconditioner whose prolongator keeps an exact partition of unity and whose smoother is SPD for every network output; 45% fewer PCG iterations than same-sparsity smoothed aggregation on unseen cut-cell geometries, with NVIDIA Warp GPU kernels and JAX/PyTorch adjoints.
 - **Structure-preserving discretizations.** Summation-by-parts operators on B-spline finite element spaces; mass, momentum and energy conserved to round-off; provably energy-stable wall closures.
 - **Matrix-free methods.** Batched 1D line kernels instead of assembled 3D operators: 16.8M unknowns in 1.98 s with 6.14 KB of operator data.
 - **Scientific ML and learning theory.** Conditioning of PINNs and DeepONets, Kolmogorov-optimal scaling laws for spline regression, and exact results for RL fine-tuning of LLMs: the GRPO standard-deviation identity, sampling ceilings of test-time scaling, and the pass@k single-crossing law.
@@ -22,7 +22,7 @@ The Bay–Yearick Lab is a two-PhD research group from the University of Illinoi
 <td width="50%" valign="top">
 <a href="https://github.com/bay-yearick-lab/learned-cutcell-amg"><img src="assets/card_learned_amg.gif" width="100%" alt="Two-level multigrid hierarchy on a cut-cell mesh with learned prolongation"></a><br>
 <a href="https://github.com/bay-yearick-lab/learned-cutcell-amg"><b>learned-cutcell-amg</b></a><br>
-Learned algebraic multigrid inside preconditioned CG, SPD by construction: 46% fewer iterations than smoothed aggregation on 25 unseen cut geometries, trained on 24&sup2; grids and run zero-shot at 224&sup2;. NVIDIA Warp GPU kernels, JAX and PyTorch adjoints.
+Learned algebraic multigrid inside preconditioned CG, SPD by construction: 45% fewer iterations than same-sparsity smoothed aggregation on 25 unseen cut geometries, trained on 24&sup2; grids and run zero-shot at 224&sup2;. NVIDIA Warp GPU kernels, JAX and PyTorch adjoints.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/bay-yearick-lab/gpu-cutcell-navier-stokes"><img src="assets/card_tgv.gif" width="100%" alt="Compressible Taylor-Green vortex, vorticity isosurfaces"></a><br>

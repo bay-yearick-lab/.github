@@ -1,16 +1,6 @@
 <img src="assets/banner_lab.png" alt="Isosurfaces of vorticity magnitude in a compressible Taylor-Green vortex, coloured by dilatation" width="100%">
 
-The Bay–Yearick Lab is a two-PhD research group from the University of Illinois Urbana-Champaign. We build numerical solvers that learn and run on GPUs: learned multigrid with exact guarantees, GPU-native sparse and matrix-free solvers, differentiable PDE solves, and structure-preserving discretizations for CFD and thermal-fluid problems. Our fixes ship upstream in PETSc and SciPy.
-
-### Upstream contributions
-
-<p>
-<a href="https://gitlab.com/petsc/petsc/-/merge_requests/9911"><img src="https://img.shields.io/badge/PETSc-!9911%20merged-8250df?style=flat-square&logo=gitlab&logoColor=white" alt="PETSc merge request !9911 merged"></a>
-<a href="https://github.com/scipy/scipy/pull/26900"><img src="https://img.shields.io/badge/SciPy-%2326900%20merged-8250df?style=flat-square&logo=scipy&logoColor=white" alt="SciPy pull request #26900 merged"></a>
-</p>
-
-- **[PETSc](https://petsc.org): single-precision GPU multigrid with NVIDIA AmgX** ([petsc/petsc!9911](https://gitlab.com/petsc/petsc/-/merge_requests/9911), merged into `main`). PETSc, the Argonne-led toolkit for scalable scientific computing, could not use its AmgX GPU algebraic multigrid preconditioner (`PCAMGX`) in single-precision builds. `PCAMGX` now picks the AmgX float mode from the precision of `PetscScalar`, configure rejects complex builds that used to fail at compile time, AmgX builds against the NVHPC math libraries with CMake 3.26, and the single-precision CUDA CI job now tests AmgX. Single precision converges in **the same CG iterations as double** on 1 and 2 MPI ranks (relative residual ≈1.5×10⁻⁷), tested on an RTX 5060 Ti (sm_120) with CUDA 12.9, GCC 14 and NVHPC 26.9. Closes [petsc/petsc#1802](https://gitlab.com/petsc/petsc/-/issues/1802).
-- **[SciPy](https://scipy.org): complex boundary-value problems** ([scipy/scipy#26900](https://github.com/scipy/scipy/pull/26900), merged for SciPy 2.0.0). Fixed convergence of `scipy.integrate.solve_bvp` for complex-valued problems: the Newton line search measured complex steps with `np.dot` instead of the squared norm.
+The Bay–Yearick Lab is a two-PhD research group from the University of Illinois Urbana-Champaign. We build numerical solvers that learn and run on GPUs: learned multigrid with exact guarantees, GPU-native sparse and matrix-free solvers, differentiable PDE solves, and structure-preserving discretizations for CFD and thermal-fluid problems.
 
 ### Solvers
 
